@@ -37,7 +37,7 @@
     "playwright": "^1.50.1",
     "postcss": "^8.5.35",
     "tailwindcss": "^3.4.17",
-    "typescript": "^5.7.2"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "postcss": "$postcss"
